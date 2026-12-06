@@ -1,82 +1,12 @@
 {
   "username": "johnsikder312-spec",
-  "fetched_at": "2026-12-05T05:51:39.131853+00:00",
+  "fetched_at": "2026-12-06T05:38:04.867771+00:00",
   "total_contributions": 40,
   "active_days": 12,
   "longest_streak": 2,
   "current_streak": 0,
-  "total_days_tracked": 371,
+  "total_days_tracked": 365,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0,
-      "weekday": 0,
-      "tooltip": "No contributions on November 30th.",
-      "year": 2025,
-      "month": 11,
-      "day": 30
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0,
-      "weekday": 1,
-      "tooltip": "No contributions on December 1st.",
-      "year": 2025,
-      "month": 12,
-      "day": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0,
-      "weekday": 2,
-      "tooltip": "No contributions on December 2nd.",
-      "year": 2025,
-      "month": 12,
-      "day": 2
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0,
-      "weekday": 3,
-      "tooltip": "No contributions on December 3rd.",
-      "year": 2025,
-      "month": 12,
-      "day": 3
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0,
-      "weekday": 4,
-      "tooltip": "No contributions on December 4th.",
-      "year": 2025,
-      "month": 12,
-      "day": 4
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0,
-      "weekday": 5,
-      "tooltip": "No contributions on December 5th.",
-      "year": 2025,
-      "month": 12,
-      "day": 5
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0,
-      "weekday": 6,
-      "tooltip": "No contributions on December 6th.",
-      "year": 2025,
-      "month": 12,
-      "day": 6
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -3716,81 +3646,19 @@
       "year": 2026,
       "month": 12,
       "day": 5
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0,
+      "weekday": 0,
+      "tooltip": "No contributions on December 6th.",
+      "year": 2026,
+      "month": 12,
+      "day": 6
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0,
-        "weekday": 0,
-        "tooltip": "No contributions on November 30th.",
-        "year": 2025,
-        "month": 11,
-        "day": 30
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0,
-        "weekday": 1,
-        "tooltip": "No contributions on December 1st.",
-        "year": 2025,
-        "month": 12,
-        "day": 1
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0,
-        "weekday": 2,
-        "tooltip": "No contributions on December 2nd.",
-        "year": 2025,
-        "month": 12,
-        "day": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0,
-        "weekday": 3,
-        "tooltip": "No contributions on December 3rd.",
-        "year": 2025,
-        "month": 12,
-        "day": 3
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0,
-        "weekday": 4,
-        "tooltip": "No contributions on December 4th.",
-        "year": 2025,
-        "month": 12,
-        "day": 4
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0,
-        "weekday": 5,
-        "tooltip": "No contributions on December 5th.",
-        "year": 2025,
-        "month": 12,
-        "day": 5
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0,
-        "weekday": 6,
-        "tooltip": "No contributions on December 6th.",
-        "year": 2025,
-        "month": 12,
-        "day": 6
-      }
-    ],
     [
       {
         "date": "2025-12-07",
@@ -7534,6 +7402,24 @@
         "month": 12,
         "day": 5
       }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 0,
+        "tooltip": "No contributions on December 6th.",
+        "year": 2026,
+        "month": 12,
+        "day": 6
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ],
   "month_labels": [
@@ -7542,51 +7428,51 @@
       "name": "Dec"
     },
     {
-      "col": 4,
+      "col": 3,
       "name": "Jan"
     },
     {
-      "col": 9,
+      "col": 8,
       "name": "Feb"
     },
     {
-      "col": 13,
+      "col": 12,
       "name": "Mar"
     },
     {
-      "col": 17,
+      "col": 16,
       "name": "Apr"
     },
     {
-      "col": 21,
+      "col": 20,
       "name": "May"
     },
     {
-      "col": 26,
+      "col": 25,
       "name": "Jun"
     },
     {
-      "col": 30,
+      "col": 29,
       "name": "Jul"
     },
     {
-      "col": 34,
+      "col": 33,
       "name": "Aug"
     },
     {
-      "col": 39,
+      "col": 38,
       "name": "Sep"
     },
     {
-      "col": 43,
+      "col": 42,
       "name": "Oct"
     },
     {
-      "col": 48,
+      "col": 47,
       "name": "Nov"
     },
     {
-      "col": 52,
+      "col": 51,
       "name": "Dec"
     }
   ]

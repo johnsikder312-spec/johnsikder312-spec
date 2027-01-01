@@ -190,6 +190,7 @@
   <text x="602.0" y="78" class="axis-label">Oct</text>
   <text x="672.0" y="78" class="axis-label">Nov</text>
   <text x="728.0" y="78" class="axis-label">Dec</text>
+  <text x="784.0" y="78" class="axis-label">Jan</text>
 
   <!-- Day of Week Labels -->
   <text x="46" y="108.0" class="axis-label" text-anchor="end">Mon</text>
@@ -1303,6 +1304,9 @@
 </rect>
   <rect x="784.0" y="142.0" width="10.5" height="10.5" rx="2.5" fill="#161b22" stroke="#21262d" stroke-width="0.7" class="cal-cell col-52">
   <title>No contributions on December 31st.</title>
+</rect>
+  <rect x="784.0" y="156.0" width="10.5" height="10.5" rx="2.5" fill="#161b22" stroke="#21262d" stroke-width="0.7" class="cal-cell col-52">
+  <title>No contributions on January 1st.</title>
 </rect>
 
   <!-- Footer Info & Legend -->
